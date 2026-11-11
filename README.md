@@ -19,8 +19,8 @@ Remove `published` to take an Issue down. Closing an Issue does not unpublish it
 the repository owner (or `github.allowed_authors`) are published.
 
 If one Issue has a problem, for example an invalid tag, the rest of the site is still published.
-The run is marked failed, and its summary names the Issue and what to fix. A failed run leaves the
-site that was live before in place.
+The run is marked failed after deployment, and its summary names the Issue and what to fix.
+An export or build failure that prevents deployment leaves the previous site in place.
 
 ## Settings
 

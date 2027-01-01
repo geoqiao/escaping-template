@@ -1,5 +1,7 @@
 # Your Issue-based personal site
 
+**Maintenance status:** This template is in minimal maintenance. It stays pinned to `escaping-site` `0.6.0` and uses `pnpm` on its existing lockfile. It does not track upgrades to the main escaping tool.
+
 Write in GitHub Issues; this repository turns them into a website.
 [escaping](https://github.com/geoqiao/escaping) writes your published Issues as Markdown files,
 and the [Astro](https://astro.build/) site in this repository draws the pages. The site code is
